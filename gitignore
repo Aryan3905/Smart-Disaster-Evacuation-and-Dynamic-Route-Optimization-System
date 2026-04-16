@@ -1,0 +1,32 @@
+# Compiled binaries
+evacuation
+evacuation.exe
+*.o
+*.out
+*.a
+*.so
+*.dll
+
+# Build directories
+build/
+bin/
+obj/
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug files
+*.dSYM/
+*.pdb
