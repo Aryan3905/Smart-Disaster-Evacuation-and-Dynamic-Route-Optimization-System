@@ -182,14 +182,6 @@ smart-disaster-evacuation/
 
 ---
 
-## 👨‍💻 Team
-
-| Name | Role |
-|------|------|
-| Team Nirvana | Algorithm Design & Implementation |
-| DAA-IV-T021 | B.Tech CSE, Graphic Era University |
-
----
 
 ## 📚 References
 
@@ -199,6 +191,3 @@ smart-disaster-evacuation/
 
 ---
 
-<div align="center">
-Made with 💀 by Team Nirvana &nbsp;·&nbsp; Graphic Era University
-</div>
